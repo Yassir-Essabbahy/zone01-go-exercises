@@ -1,15 +1,12 @@
-# Zone01 Piscine — Algorithms, Data Structures & Low-Level Go
+# Zone01 Piscine | Go Exercises
 
-[![Language](https://img.shields.io/badge/Language-Go%201.25+-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
-[![School](https://img.shields.io/badge/Campus-Zone01%20Oujda-7B2CBF?style=for-the-badge)](https://zone01oujda.ma/)
-[![Framework](https://img.shields.io/badge/01--Edu-z01-brightgreen?style=for-the-badge)](https://github.com/01-edu/z01)
-[![Pedagogy](https://img.shields.io/badge/Method-Peer--to--Peer-orange?style=for-the-badge)](https://01-edu.org/)
+Go algorithms and data structures from the Zone01 Oujda Piscine.
 
-A curated repository of 60+ algorithmic solutions, low-level data structures, and command-line utilities developed during the intensive 4-week **Piscine at Zone01 Oujda** (part of the global **01Edu** network).
+- Linked lists, recursion, sorting and string parsing
+- Command-line utilities and low-level programming exercises
 
-All implementations are coded in **Go (Golang)** strictly following low-level computational constraints—implementing memory structures, sorting routines, and pointer mechanics from first principles without standard library shortcuts.
-
----
+<details>
+<summary>Technical documentation</summary>
 
 ## 🎯 About the Zone01 Piscine
 
@@ -130,6 +127,8 @@ go test ./...
 **Yassir ESSABAHY**  
 * Alumni, Zone01 Oujda (01Edu Network)  
 * Solo Game Developer & Technical Artist  
-* Portfolio: [yessirdev.vercel.app](https://yessirdev.vercel.app)  
+* Portfolio: [yassir-essabbahy.cv](https://yassir-essabbahy.cv)  
 * LinkedIn: [linkedin.com/in/yessir001](https://www.linkedin.com/in/yessir001/)  
 * Instagram: [@thats_yessir](https://www.instagram.com/thats_yessir)
+
+</details>
